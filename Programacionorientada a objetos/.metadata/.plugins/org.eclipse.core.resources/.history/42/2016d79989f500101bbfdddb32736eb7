@@ -1,0 +1,22 @@
+package estadio;
+
+public class estadios {
+// DECLARACIONES 
+	private String equipo;
+	private String estadio;
+	private int capacidad;
+	private String mascota;
+	//delcaracion de costructor parametrizados
+	// incia clase con atributos
+	public estadios() { 
+	
+}
+//constructor con  parametros
+	public estadios( String equipo, String estadio, int capacidad, String mascota) {
+		this.equipo;
+		this.estadio;
+		this.capacidad;
+		this.mascota;
+		
+	}
+}

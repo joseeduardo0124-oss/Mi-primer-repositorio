@@ -1,0 +1,26 @@
+package com.mx.empleado;
+
+public class principal {
+	public static void main(String args[] ) {
+		//instanciar objeto
+		empleado emp1 = new empleado(" David", " Gonzales ", " Jimenez", 8527418754, 58, 6500.13);
+		empleado emp2 = new empleado(" Jose", " Anaya ", " Sanchez", 7714043645, 23, 15000);
+				//
+				empleado empAux = null;
+				// instanciar
+				implementacion imp = new implementacion();
+				
+				//alamcenartodoslosobjetosenlalista 
+				imp.create(1, emp1);
+				imp.create(2, emp2);
+				imp.create(3, emp3);
+				imp.create(4, emp4);
+				imp.create(5, emp5);
+				imp.create(6, emp6);
+				imp.create(7, emp7);
+				
+				// mostrar
+				imp.read();
+	}
+	
+}

@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename package &apos;com.mx.Jugadores&apos; to &apos;com.mx.Jugador&apos;&#x0D;&#x0A;- Original project: &apos;Actividad2&apos;&#x0D;&#x0A;- Original element: &apos;Actividad2/src/com.mx.Jugadores&apos;&#x0D;&#x0A;- Renamed element: &apos;Actividad2/src/com.mx.Jugador&apos;&#x0D;&#x0A;- Update references to refactored element&#x0D;&#x0A;- Update textual occurrences in comments and strings" description="Rename package &apos;com.mx.Jugadores&apos;" flags="589830" hierarchical="false" id="org.eclipse.jdt.ui.rename.package" input="/src&lt;com.mx.Jugadores" name="com.mx.Jugador" qualified="false" references="true" stamp="1768930026797" textual="false" version="1.0"/>
+</session>

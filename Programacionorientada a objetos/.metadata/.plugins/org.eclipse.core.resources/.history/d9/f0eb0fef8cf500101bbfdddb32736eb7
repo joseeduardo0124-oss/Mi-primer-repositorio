@@ -1,0 +1,60 @@
+package estadio;
+
+import java.util.ArrayList;
+import java.util.List;
+import java.util.Scanner;
+
+
+public class estadio {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		estadios a1 = new estadios("pachuca", "Pachuca", 8, "Tuzo");
+		estadios a2 = new estadios("Tigres", "Nuevo leon",8, "Tigre");
+		estadios a3 = new estadios("Pumas", "cdmx", 7, "Puma");
+		estadios a4 = new estadios("Xolos", "Tijuana", 1, "Xoloitzcuintle");
+		estadios a5 = new estadios("Santos", "Torreon",6, "Guerrero");
+		estadios a6 = new estadios("Toluca", "Toluca",11, "Diablo");
+		//Objetivo auxiliar
+		estadios auAux = null;
+		
+		//declaracionde una lista 
+		List<estadios> lista = new ArrayList<estadios>();
+		 
+		//agregar los objetivos void la lista 
+		
+		lista.add(a1);
+		lista.add(a2);
+		lista.add(a3);
+		
+		// mostrar loque esta en la lista 
+		System.out.println(lista);
+		// buscar elementoespecifico 
+		auAux= lista.get(1);
+		System.out.println("Elemento encontrado" + auAux);
+		
+		// editar
+		auAux = lista.get(2);
+		auAux.setmascota("Jaguar");
+		auAux.setcapeonatos(3);
+		System.out.println("Elemento editado" + auAux);
+		// eliminar elemanto de la lista 
+		lista.remove(3);
+		System.out.println("lista actualizada/n" + lista);
+		//encontrar elemtos de lalista 
+		System.out.println("exixten"+ lista.size()+"estadios en la lista ");
+		//Eliminar todo 
+		lista.clear();
+		//validarsisi esta vacia
+		if(lista.isEmpty()) {
+			System.out.println(lista);
+			}
+		}
+		
+		
+		
+		
+		
+		
+             
+}

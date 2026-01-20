@@ -1,0 +1,44 @@
+package com.mx.automovil;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class principal {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+Automovil a1 = new Automovil("Toyota", "corolla", 150000, "rojo");
+Automovil a2 = new Automovil("seat", "Toledo", 170000, "Negro");
+Automovil a3 = new Automovil("Honda", "civic", 200000, "gris");
+
+
+// objetivo auxiliar
+Automovil auAux = null;
+
+//declaracon de una lista para alamacenar los objero
+List<Automovil> lista = new ArrayList<Automovil>();
+ 
+//agregalosobjetivode la lista 
+
+lista.add(a1);
+lista.add(a2);
+lista.add(a3);
+
+//mostrar loqute en la lista
+System.out.println(lista);
+//buscar elemntoespecifico
+auAux= lista.get(1);
+System.out.println("Elementoencontrado" + auAux);
+
+// editar
+auAux = lista.get(2);
+auAux.setColor("Amazul");
+auAux.setPrecio(3);
+System.out.println(" Elemento editado "+ auAux);
+
+//eliminarelementodela lista 
+lista.remove(3);
+System.out.print("lista actualizada/n" + lista);
+	}
+
+}

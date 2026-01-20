@@ -1,0 +1,29 @@
+package com.mx.automovil;
+
+public class Automovil {
+// declacionde los atributos
+	private String marca;
+	private String subMarca;
+	private int precio;
+	private String color;
+	// declaraciondelosconstructore:incializan la clase
+	//constructor por defecto 
+	public Automovil() {
+		
+	}
+	//constructor con parametros oconstructor paramestrixados
+	//iniciliza la clase con sus atrinutos
+	public Automovil(String marca, String subMarca, int precio, String color, ){
+        this.marca= marca;
+        this.subMarca= subMarca;
+        this.precio = precio;
+        this.color = color;
+        
+	}
+	
+	
+//metodotoString: convertir las cadenas legibles para que se puedan interpreter
+	public String ToString() {
+		return "Automovi=[marca=" + marca + "subMarca = " + subMarca +]
+	}
+}

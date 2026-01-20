@@ -1,0 +1,10 @@
+package estadio;
+
+public class estadio {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

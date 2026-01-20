@@ -1,0 +1,25 @@
+package com.mx.empleado;
+
+public class empleado {
+	private String nombre;
+	private String apellidP;
+	private String apellidoM;
+	private long telefono;
+	private int edad;
+	private double sueld;
+	
+	public Empleado() {
+	
+	}
+
+	public empleado(String nombre, String apellidP, String apellidoM, long telefono, int edad, double sueld) {
+		super();
+		this.nombre = nombre;
+		this.apellidP = apellidP;
+		this.apellidoM = apellidoM;
+		this.telefono = telefono;
+		this.edad = edad;
+		this.sueld = sueld;
+	}
+	
+}

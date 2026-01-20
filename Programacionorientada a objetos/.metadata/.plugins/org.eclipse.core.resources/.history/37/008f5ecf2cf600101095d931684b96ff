@@ -1,0 +1,49 @@
+package com.mx.empleado;
+
+public class principal {
+	public static void main(String args[] ) {
+		//instanciar objeto
+		empleado emp1 = new empleado(" David", " Gonzales ", " Jimenez", 8527418754L, 58, 6500.13);
+		empleado emp2 = new empleado(" Jose", " Anaya ", " Sanchez", 7714043645L, 23, 15000);
+		empleado emp3 = new empleado(" Daniel", " Cabrera ", " Martinez", 7416043645L, 18, 1000);		
+		empleado emp4 = new empleado(" Fernado", " Licona ", " Pacheco", 6712243647L, 28, 100000);
+		empleado emp5 = new empleado(" lourdes", " Sanchez ", " Lechuga ", 7712002057L, 23, 15000);
+		empleado emp6 = new empleado(" Daniel", " Cabrera ", " Martinez", 7785053744L, 18, 1000);		
+		empleado emp7 = new empleado(" Fernado", " Licona ", " Pacheco", 922231641L, 28, 100000);
+		
+		
+		
+		
+		//
+				empleado empAux = null;
+				// instanciar
+				implementacion imp = new implementacion();
+				
+				//alamcenartodoslosobjetosenlalista 
+				imp.create(1, emp1);
+				imp.create(2, emp2);
+				imp.create(3, emp3);
+				imp.create(4, emp4);
+				imp.create(5, emp5);
+				imp.create(6, emp6);
+				imp.create(7, emp7);
+				
+				// mostrar
+				imp.read();
+				//buscar
+				empAux = imp.buscar(1);
+				System.out.println("Elemento encontrado:" + empAux);
+				//editar
+				empAux = imp.buscar(1);
+				empAux.setNombre("julian");
+				empAux.getSueld();
+				imp.update(1, emp1);
+				System.out.println("Elemento editdo" + empAux);
+				//eliminar
+				imp.delate(2);
+				imp.read();
+				//contar
+				imp.contar();
+	}
+	
+}
